@@ -1,0 +1,12 @@
+{
+  "name": "customer-feedback-intelligence-system",
+  "version": "1.0.0",
+  "description": "A high-performance pipeline and dashboard designed to clean, analyze, and visualize customer feedback for QuickCart (a food and grocery delivery app). It processes messy raw CSV inputs, standardizes fields, performs AI-driven sentiment analysis, categorizes user complaints, and presents results in a premium, light-themed analytics dashboard.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+  }
